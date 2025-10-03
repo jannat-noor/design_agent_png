@@ -17,13 +17,7 @@ LOCATION = os.getenv("GOOGLE_CLOUD_LOCATION", "global")
 BUCKET_NAME = os.getenv("GOOGLE_CLOUD_STORAGE_BUCKET")
 IMAGEN_MODEL_ID = "imagen-3.0-generate-002"
 
-
-#PROJECT_ID = "ai2396-intellimake-env4"
-#LOCATION = "us-central1"
-#IMAGEN_MODEL_ID = "imagen-3.0-generate-002"
-
 client = genai.Client(vertexai=True, project=PROJECT_ID, location=LOCATION)
-#prompt = "A rectangle shaped wooden keychain with a logo W"
 
 def generate_image(prompt: str, fact: str) -> str:
     
