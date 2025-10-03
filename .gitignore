@@ -1,0 +1,23 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Environment
+.env
+
+# Temp images / outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Notebook
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
